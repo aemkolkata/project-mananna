@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Team-Mananna")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbf18136ef9bb358b5162248a6ac217b4e52e1a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Team-Mananna")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Team-Mananna")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
